@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    float a, b;
+    char op;
+    if (!(cin >> a >> op >> b)) return 0;
+
+    switch (op) {
+        case '+': cout << (a + b); break;
+        case '-': cout << (a - b); break;
+        case '*': cout << (a * b); break;
+        case '/':
+            if (b == 0) cout << "Bölmə xətası
+            else cout << (a / b);
+            break;
+        default: cout << "Səhv";
+    }
+    return 0;
+}
